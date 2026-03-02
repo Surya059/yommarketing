@@ -1,36 +1,32 @@
-// @project
 import branding from '@/branding.json';
-import { BUY_NOW_URL } from '@/path';
-
-const linkProps = { target: '_blank', rel: 'noopener noreferrer' };
 
 export const smallHero = {
   chip: {
-    label: 'New Beta Version is Release ',
-    link: { children: 'explore now', href: BUY_NOW_URL, ...linkProps }
+    label: 'Updated • March 2026',
+    link: { children: 'Contact us', href: '/contact' }
   },
-  captionLine: `This Privacy Policy describes how ${branding.brandName} we collects, uses, and shares information about you when you use our website or services.`,
+  captionLine: 'This policy explains how YOM Solutions collects, uses, and protects information from visitors and clients.',
   headLine: 'Privacy Policy',
-  exploreBtn: { children: 'Contact Us', href: '#' }
+  exploreBtn: { children: 'Contact Us', href: '/contact' }
 };
 
 export const smallHero1 = {
   chip: {
-    label: 'New Beta Version is Release ',
-    link: { children: 'explore now', href: BUY_NOW_URL, ...linkProps }
+    label: 'Updated • March 2026',
+    link: { children: 'Contact us', href: '/contact' }
   },
-  captionLine: `This Privacy Policy describes how ${branding.brandName} we collects, uses, and shares information about you when you use our website or services.`,
-  headLine: 'Terms and Condition',
+  captionLine: 'These terms govern use of the YOM Solutions website and services.',
+  headLine: 'Terms and Conditions',
   exploreBtn: { children: 'Contact Us', href: '/contact' }
 };
 
 export const smallHero4 = {
   chip: {
-    label: 'New Beta Version is Release ',
-    link: { children: 'explore now', href: BUY_NOW_URL, ...linkProps }
+    label: 'Careers',
+    link: { children: 'Contact us', href: '/contact' }
   },
-  heading: `Build Your Future with ✦ ${branding.brandName}`,
-  caption: 'Embark on a rewarding journey with us. Find opportunities to grow, learn and make a lasting impact.',
-  exploreBtn: { children: 'See Open Position', href: '#' },
+  heading: `Build Your Future with ${branding.brandName}`,
+  caption: 'Join a team focused on operational AI, data integrity, and client delivery.',
+  exploreBtn: { children: 'See Open Roles', href: '/careers' },
   image: '/assets/images/graphics/ai/desktop1-light.svg'
 };

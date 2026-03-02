@@ -1,22 +1,22 @@
 {
-  "brandName": "SaasAble",
-  "title": "React Multipurpose UI Kit and Dashboard Template",
+  "brandName": "YOM Solutions",
+  "title": "Applied AI Systems & Workflow Automation",
   "company": {
-    "name": "Phoenixcoded",
-    "url": "https://phoenixcoded.net",
+    "name": "YOM Solutions",
+    "url": "https://yomsolutions.com",
     "socialLink": {
-      "linkedin": "https://in.linkedin.com/company/phoenixcoded",
-      "instagram": "#",
-      "facebook": "https://www.facebook.com/Phoenixcoded/",
-      "youtube": "https://www.youtube.com/@Phoenixcoded",
-      "github": "https://github.com/phoenixcoded",
-      "dribble": "https://dribbble.com/Phoenixcoded",
-      "discord": "https://discord.gg/gmqz4BWYA8",
-      "support": "https://codedthemes.support-hub.io/"
+      "linkedin": "https://www.linkedin.com/company/yom-solutions",
+      "instagram": "https://instagram.com/yomsolutions",
+      "facebook": "https://facebook.com/yomsolutions",
+      "youtube": "https://youtube.com/@yomsolutions",
+      "github": "https://github.com/yomsolutions",
+      "dribble": "https://dribbble.com/yomsolutions",
+      "discord": "https://discord.gg/yomsolutions",
+      "support": "mailto:info@yomsolutions.com"
     }
   },
   "logo": {
-    "main": "",
+    "main": "/assets/images/branding/logo-main.png",
     "logoIcon": "",
     "logoFab": "",
     "logoWatermark": ""

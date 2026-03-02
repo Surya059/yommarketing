@@ -13,7 +13,6 @@ import Typography from '@mui/material/Typography';
 import { motion } from 'framer-motion';
 
 // @project
-import branding from '@/branding.json';
 import { GraphicsCard } from '@/components/cards';
 import ContainerWrapper from '@/components/ContainerWrapper';
 import { Copyright, FollowUS, Sitemap } from '@/components/footer';
@@ -21,7 +20,6 @@ import LogoSection from '@/components/logo';
 import SvgIcon from '@/components/SvgIcon';
 
 import { CopyrightType } from '@/enum';
-import { DOCS_URL, FREEBIES_URL } from '@/path';
 import { SECTION_COMMON_PY } from '@/utils/constant';
 
 /***************************  FOOTER - 7 DATA  ***************************/
@@ -32,7 +30,6 @@ import { SECTION_COMMON_PY } from '@/utils/constant';
  * - [Footer7](https://www.saasable.io/blocks/footer/footer7)
  */
 
-const linkProps = { target: '_blank', rel: 'noopener noreferrer' };
 const data = [
   {
     id: 'resources',
@@ -40,20 +37,20 @@ const data = [
     title: 'Resources',
     menu: [
       {
-        label: 'Freebies',
-        link: { href: FREEBIES_URL, ...linkProps }
+        label: 'Case Studies',
+        link: { href: '/case-studies' }
       },
       {
-        label: 'Documentation',
-        link: { href: DOCS_URL, ...linkProps }
+        label: 'Insights',
+        link: { href: '/insights' }
       },
       {
-        label: 'Blog',
-        link: { href: 'https://blog.saasable.io/', ...linkProps }
+        label: 'FAQ',
+        link: { href: '/faq' }
       },
       {
-        label: 'Refund Policy',
-        link: { href: 'https://mui.com/store/customer-refund-policy/', ...linkProps }
+        label: 'Privacy Policy',
+        link: { href: '/privacy-policy' }
       }
     ]
   },
@@ -63,24 +60,24 @@ const data = [
     title: 'Support',
     menu: [
       {
-        label: 'Pricing',
-        link: { href: 'https://mui.com/store/items/saasable-multipurpose-ui-kit-and-dashboard/', ...linkProps }
+        label: 'Contact',
+        link: { href: '/contact' }
       },
       {
-        label: 'FAQs',
-        link: { href: 'https://phoenixcoded.gitbook.io/saasable/faq', ...linkProps }
+        label: 'Discovery Call',
+        link: { href: '/contact' }
       },
       {
-        label: 'Support',
-        link: { href: branding.company.socialLink.support, ...linkProps }
+        label: 'Terms',
+        link: { href: '/terms-condition' }
       },
       {
-        label: 'License Terms',
-        link: { href: 'https://mui.com/store/license/', ...linkProps }
+        label: 'Security & Governance',
+        link: { href: '/about#governance' }
       },
       {
-        label: 'Discord',
-        link: { href: branding.company.socialLink.discord, ...linkProps }
+        label: 'Email',
+        link: { href: 'mailto:info@yomsolutions.com' }
       }
     ]
   },
@@ -90,19 +87,16 @@ const data = [
     title: 'Company',
     menu: [
       {
-        label: 'Why Phoenixcoded?',
-        link: {
-          href: 'https://blog.saasable.io/a-decade-of-expertise-the-phoenixcoded-story-and-why-you-should-trust-us',
-          ...linkProps
-        }
-      },
-      {
         label: 'About',
-        link: { href: 'https://saasable.io/about', ...linkProps }
+        link: { href: '/about' }
       },
       {
-        label: 'Contact Us',
-        link: { href: '/contact', ...linkProps }
+        label: 'Platform',
+        link: { href: '/platform' }
+      },
+      {
+        label: 'Careers',
+        link: { href: '/careers' }
       }
     ]
   }
@@ -112,19 +106,19 @@ const iconProps = { color: 'text.secondary' };
 
 const usefullLinks = [
   {
-    icon: <SvgIcon name="tabler-brand-figma" {...iconProps} />,
-    title: 'Figma Version 1.1.0',
-    href: 'https://www.figma.com/community/file/1425095061180549847'
+    icon: <SvgIcon name="tabler-sparkles" {...iconProps} />,
+    title: 'AI Capability Brief',
+    href: '/assets/docs/capability-brief.pdf'
   },
   {
     icon: <SvgIcon name="tabler-route" {...iconProps} />,
-    title: 'React Material UI v7',
-    href: 'https://mui.com/material-ui/getting-started'
+    title: 'Workflow Methodology',
+    href: '/assets/docs/workflow-methodology.pdf'
   },
   {
-    icon: <SvgIcon name="tabler-sparkles" {...iconProps} />,
-    title: 'Documentation',
-    href: DOCS_URL
+    icon: <SvgIcon name="tabler-shield-check" {...iconProps} />,
+    title: 'Governance Principles',
+    href: '/assets/docs/governance.pdf'
   }
 ];
 
@@ -138,7 +132,7 @@ export default function Footer7() {
         {process.env.NEXT_PUBLIC_VERSION}
       </Typography>
       <Typography variant="body2" sx={{ maxWidth: { sm: 280 } }}>
-        Explore the different versions of our {branding.brandName} template.
+        Applied AI systems for operational leverage, product innovation, and workflow transformation.
       </Typography>
     </Stack>
   );

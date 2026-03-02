@@ -1,26 +1,25 @@
 // @project
 import { landingMegamenu, pagesMegamenu } from '../../common-data';
 import SvgIcon from '@/components/SvgIcon';
-import { SECTION_PATH, ADMIN_PATH, BUY_NOW_URL, DOCS_URL, FREEBIES_URL } from '@/path';
 
 /***************************  DEFAULT - NAVBAR  ***************************/
 
-const linkProps = { target: '_blank', rel: 'noopener noreferrer' };
 export const navbar = {
   customization: true,
   secondaryBtn: {
-    children: <SvgIcon name="tabler-brand-github" color="primary.main" size={18} />,
-    href: FREEBIES_URL,
-    ...linkProps,
+    children: <SvgIcon name="tabler-brand-linkedin" color="primary.main" size={18} />,
+    href: 'https://www.linkedin.com/company/yom-solutions',
+    target: '_blank',
+    rel: 'noopener noreferrer',
     sx: { minWidth: 40, width: 40, height: 40, p: 0 }
   },
-  primaryBtn: { children: 'Buy Now', href: BUY_NOW_URL, ...linkProps },
+  primaryBtn: { children: 'Book a Discovery Call', href: '/contact' },
   navItems: [
     { id: 'home', title: 'Home', link: '/' },
     landingMegamenu,
-    { id: 'components', title: 'Blocks', link: SECTION_PATH },
-    { id: 'dashboard', title: 'Dashboard', link: ADMIN_PATH, ...linkProps },
+    { id: 'case-studies', title: 'Case Studies', link: '/case-studies' },
+    { id: 'platform', title: 'Platform', link: '/platform' },
     pagesMegamenu,
-    { id: 'docs', title: 'Docs', link: DOCS_URL, ...linkProps, icon: 'tabler-pin-invoke' }
+    { id: 'contact', title: 'Contact', link: '/contact' }
   ]
 };

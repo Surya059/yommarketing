@@ -8,8 +8,6 @@ import Typography from '@mui/material/Typography';
 // @project
 import branding from '@/branding.json';
 import { MegaMenuType } from '@/enum';
-import { ADMIN_PATH, BUY_NOW_URL, DOCS_URL, PAGE_PATH, PRIVIEW_PATH } from '@/path';
-import { Themes } from '@/config';
 
 const linkProps = { target: '_blank', rel: 'noopener noreferrer' };
 
@@ -20,9 +18,9 @@ function FooterData() {
     <Stack direction={{ sm: 'row' }} sx={{ gap: 1.5, justifyContent: 'space-between', alignItems: { xs: 'flex-start', sm: 'center' } }}>
       <Stack sx={{ gap: 1 }}>
         <Stack direction="row" sx={{ alignItems: 'center', gap: 1 }}>
-          <Typography variant="h5">Explore our range of landing demos tailored to suit your needs</Typography>
+          <Typography variant="h5">AI systems built for real operations</Typography>
           <Chip
-            label="Featured"
+            label="Applied AI"
             size="small"
             slotProps={{ label: { sx: { pl: 1.25, pr: 1.5, py: 0.5, typography: 'caption', my: 0.2 } } }}
             sx={{ bgcolor: 'background.default', display: { xs: 'none', sm: 'inline-flex' } }}
@@ -38,18 +36,15 @@ function FooterData() {
           />
         </Stack>
         <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-          {branding.brandName} offers 200+ customizable blocks, empowering you to effortlessly design and build landing pages tailored to
-          your product or service needs.
+          We build deployable, measurable AI workflows — not demos.
         </Typography>
       </Stack>
       <Button
         variant="contained"
         sx={{ display: { xs: 'none', sm: 'inline-flex' }, minWidth: 100, px: { xs: 2 }, py: 1.25 }}
-        href={BUY_NOW_URL}
-        target="_blank"
-        rel="noopener noreferrer"
+        href="/case-studies"
       >
-        Buy Now
+        Explore Case Studies
       </Button>
     </Stack>
   );
@@ -58,60 +53,48 @@ function FooterData() {
 /***************************  NAVBAR - MEGAMENU LANDINGS  ***************************/
 
 export const landingMegamenu = {
-  id: 'landings',
-  title: 'Landings',
+  id: 'solutions',
+  title: 'Solutions',
   megaMenu: {
     type: MegaMenuType.MEGAMENU4,
     popperOffsetX: 195,
-    toggleBtn: { children: 'Landings' },
+    toggleBtn: { children: 'Solutions' },
     menuItems: [
       {
-        title: 'CRM',
-        theme: Themes.THEME_CRM,
-        image: '/assets/images/mega-menu/crm-light.svg',
-        status: 'Pro'
-      },
-      {
-        title: 'AI',
-        theme: Themes.THEME_AI,
+        title: 'Agentic Workflows',
         image: '/assets/images/mega-menu/ai-light.svg',
-        status: 'Pro'
+        status: 'Core',
+        link: { href: '/solutions#agentic-workflows' }
       },
       {
-        title: 'Crypto',
-        theme: Themes.THEME_CRYPTO,
-        image: '/assets/images/mega-menu/crypto-light.svg',
-        status: 'Pro'
-      },
-      {
-        title: 'Hosting',
-        theme: Themes.THEME_HOSTING,
+        title: 'Voice & Conversational AI',
         image: '/assets/images/mega-menu/hosting-light.svg',
-        status: 'Pro'
+        status: 'Core',
+        link: { href: '/solutions#voice-conversational-ai' }
       },
       {
-        title: 'PMS',
-        theme: Themes.THEME_PMS,
-        image: '/assets/images/mega-menu/pms-light.svg',
-        status: 'Pro'
-      },
-      {
-        title: 'HRM',
-        theme: Themes.THEME_HRM,
-        image: '/assets/images/mega-menu/hrm-light.svg',
-        status: 'Pro'
-      },
-      {
-        title: 'Plugin',
-        theme: Themes.THEME_PLUGIN,
-        image: '/assets/images/mega-menu/plugin-light.svg',
-        status: 'Pro'
-      },
-      {
-        title: 'LMS',
-        theme: Themes.THEME_LMS,
+        title: 'Document Intelligence',
         image: '/assets/images/mega-menu/lms-light.svg',
-        status: 'Pro'
+        status: 'Core',
+        link: { href: '/solutions#document-intelligence' }
+      },
+      {
+        title: 'Insight & Reporting Systems',
+        image: '/assets/images/mega-menu/pms-light.svg',
+        status: 'Core',
+        link: { href: '/solutions#insight-reporting' }
+      },
+      {
+        title: 'AI Platforms & Tooling',
+        image: '/assets/images/mega-menu/plugin-light.svg',
+        status: 'Core',
+        link: { href: '/solutions#ai-platforms' }
+      },
+      {
+        title: 'Industry-Specific Automation',
+        image: '/assets/images/mega-menu/hrm-light.svg',
+        status: 'Core',
+        link: { href: '/solutions#industry-automation' }
       }
     ],
     footerData: FooterData()
@@ -126,7 +109,7 @@ function BannerData() {
       <Stack sx={{ gap: 1 }}>
         <Stack sx={{ alignItems: 'flex-start', gap: 1.5 }}>
           <Chip
-            label={`${branding.brandName} Admin Template`}
+            label="Applied AI Systems"
             icon={
               <CardMedia
                 component="img"
@@ -140,14 +123,14 @@ function BannerData() {
             slotProps={{ label: { sx: { px: 1.5, py: 0.5, typography: 'subtitle2' } } }}
             sx={{ bgcolor: 'background.default', '& .MuiChip-icon': { ml: 1.25 } }}
           />
-          <Typography variant="h5">Stunning dashboards designed to meet your needs.</Typography>
+          <Typography variant="h5">Make AI an operational advantage</Typography>
         </Stack>
         <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-          Effortlessly manage your app’s backend with customizable admin dashboards that enhance productivity.
+          We help teams redesign workflows, integrate tools, and scale AI adoption.
         </Typography>
       </Stack>
-      <Button href={ADMIN_PATH} variant="contained" sx={{ minWidth: 92, px: { xs: 2 }, py: 1.25 }}>
-        View Dashboard
+      <Button href="/contact" variant="contained" sx={{ minWidth: 92, px: { xs: 2 }, py: 1.25 }}>
+        Book a Call
       </Button>
     </Stack>
   );
@@ -156,44 +139,37 @@ function BannerData() {
 /***************************  NAVBAR - MEGAMENU PAGES  ***************************/
 
 export const pagesMegamenu = {
-  id: 'pages',
-  title: 'Pages',
+  id: 'company',
+  title: 'Company',
   megaMenu: {
     type: MegaMenuType.MEGAMENU5,
-    toggleBtn: { children: 'Pages' },
+    toggleBtn: { children: 'Company' },
     popperWidth: 860,
     menuItems: [
       {
-        title: 'General',
+        title: 'Company',
         itemsList: [
-          { title: 'About', link: { href: 'https://stage.saasable.io/about', ...linkProps } },
-          { title: 'Career', status: 'Pro' },
-          { title: 'Privacy Policy', link: { href: PAGE_PATH.privacyPolicyPage, ...linkProps } },
-          { title: 'Contact Us', status: 'Pro' },
-          { title: 'FAQs', status: 'Pro' },
-          { title: 'Pricing', status: 'Pro' }
+          { title: 'About', link: { href: '/about' } },
+          { title: 'Platform', link: { href: '/platform' } },
+          { title: 'Case Studies', link: { href: '/case-studies' } },
+          { title: 'Contact', link: { href: '/contact' } }
         ]
       },
       {
-        title: 'Maintenance',
+        title: 'Resources',
         itemsList: [
-          { title: 'Coming Soon', status: 'Pro' },
-          { title: 'Error 404', link: { href: PRIVIEW_PATH.error404, ...linkProps } },
-          { title: 'Error 500', link: { href: PRIVIEW_PATH.error500, ...linkProps } },
-          { title: 'Under Maintenance', status: 'Pro' }
+          { title: 'Insights', link: { href: '/insights' } },
+          { title: 'FAQs', link: { href: '/faq' } },
+          { title: 'Privacy Policy', link: { href: '/privacy-policy' } },
+          { title: 'Terms', link: { href: '/terms-condition' } }
         ]
       },
       {
         title: 'External',
         itemsList: [
-          { title: 'Blog', link: { href: 'https://blog.saasable.io/', ...linkProps } },
-          { title: 'Documentation', link: { href: DOCS_URL, ...linkProps } },
-          { title: 'Support', link: { href: branding.company.socialLink.support, ...linkProps } },
-          {
-            title: 'Discord',
-            link: { href: branding.company.socialLink.discord, ...linkProps }
-          },
-          { title: 'Terms & Conditions', link: { href: 'https://mui.com/store/terms/', ...linkProps } }
+          { title: 'LinkedIn', link: { href: branding.company.socialLink.linkedin, ...linkProps } },
+          { title: 'GitHub', link: { href: branding.company.socialLink.github, ...linkProps } },
+          { title: 'Email', link: { href: 'mailto:info@yomsolutions.com' } }
         ]
       }
     ],

@@ -4,8 +4,9 @@ import { PAGE_PATH, SECTION_PATH } from '@/path';
 
 /***************************  SEO METADATA - MAIN LAYOUT  ***************************/
 
-const title = `${branding.brandName} ${branding.title}`;
-const description = `The multipurpose ${branding.brandName} UI Kit built with React and Material UI is designed for businesses of all sizes to streamline customer management, sales tracking, and marketing optimization. Create stunning SaaS landing and admin with just few clicks!`;
+const title = `${branding.brandName} | ${branding.title}`;
+const description =
+  'We build agentic workflows, document intelligence, and AI platforms that turn operational bottlenecks into measurable business value.';
 
 const ogCommonMetadata = {
   locale: 'en_US',
@@ -16,18 +17,19 @@ const ogCommonMetadata = {
 
 export const mainMetadata = {
   title: {
-    template: `%s | ${title}`,
+    template: `%s | ${branding.brandName}`,
     default: title // a default is required when creating a template
   },
   description,
   applicationName: title,
   keywords: [
-    'SaaS',
-    `${branding.brandName}`,
-    'Software as a Service',
-    'Cloud-based software',
-    'Project management tools',
-    'Enterprise software'
+    'Applied AI',
+    'Agentic workflows',
+    'Workflow automation',
+    'Document intelligence',
+    'Voice bots',
+    'AI platforms',
+    'Operational AI'
   ],
   creator: `${branding.company.name}`,
   metadataBase: new URL(process.env.NEXT_PUBLIC_METADATA_BASE || 'http://localhost:3000'),
@@ -45,13 +47,13 @@ export const mainMetadata = {
 /***************************  SEO METADATA - SECTIONS  ***************************/
 
 const sectionCommonMeta = {
-  title: 'Blocks',
-  description: `Explore ${branding.brandName} extensive library of 200+ customizable UI blocks, designed to build cohesive SaaS applications effortlessly. From hero sections to pricing tables and admin components, find everything you need to create stunning, functional interfaces.`
+  title: 'Sections',
+  description: 'Explore components and patterns used in our AI systems portfolio.'
 };
 
 const aboutPageCommonMeta = {
   title: 'About',
-  description: `${branding.brandName} is a complete SaaS UI kit designed to streamline front-end and admin interface design with 200+ customizable blocks, saving time and ensuring consistent, cohesive user experiences across your application.`
+  description: 'Applied AI team focused on workflow redesign, agentic orchestration, and deployable systems.'
 };
 
 const careerPageCommonMeta = {
@@ -61,24 +63,24 @@ const careerPageCommonMeta = {
 
 const faqPageCommonMeta = {
   title: 'FAQ',
-  description: `Find answers to common questions about ${branding.brandName} UI kit, features, pricing, and more. Our FAQ page provides clear, concise information to help you make the most of ${branding.brandName} and streamline your design workflow.`
+  description: 'Answers about our AI process, engagement models, and data governance.'
 };
 
 const pricingPageCommonMeta = {
   title: 'Pricing',
-  description: `Discover flexible pricing plans for ${branding.brandName} complete UI kit, designed to fit teams of all sizes. Choose the plan that best suits your needs and get access to powerful design tools to build seamless SaaS applications.`
+  description: 'Engagement models for AI pilots, implementations, and platform partnerships.'
 };
 
 const comingSoonPageCommonMeta = { title: 'Coming soon', description: 'Coming soon' };
 
 const privacyPolicyCommonMeta = {
   title: 'Privacy Policy',
-  description: `${branding.brandName} privacy policy page outlines our commitment to data protection, detailing how user information is collected, stored, and managed to ensure transparency and build trust with your audience.`
+  description: `${branding.brandName} privacy policy outlines how we collect, use, and protect information.`
 };
 
 const contactUsCommonMeta = {
   title: 'Contact US',
-  description: `${branding.brandName} contact us page is crafted to generate excitement and capture leads, providing a visually appealing placeholder for upcoming launches and a subscription option for early notifications.`
+  description: `Contact ${branding.brandName} to discuss workflow automation, AI platforms, and applied AI pilots.`
 };
 
 const error404PageCommonMeta = { title: 'Error 404', description: 'Error 404' };

@@ -61,57 +61,57 @@ function useScrollspy(ids, offset = 0) {
 const menuItems = [
   {
     id: 'acceptance-of-terms',
-    heading: 'Acceptance of terms',
+    heading: 'Acceptance of Terms',
     caption:
-      'By accessing and using this website, you agree to be bound by these Terms and Conditions of Use. If you do not agree with any part of these terms, you must not use the website. shares information about you when you use our website or services. By accessing or using our website, you consent to the practices described in this policy.'
+      'By accessing or using the YOM Solutions website, you agree to these Terms and Conditions. If you do not agree, please discontinue use.'
   },
   {
-    id: 'changes-to-terms',
-    heading: 'Changes to terms',
+    id: 'services',
+    heading: 'Services & Engagements',
     caption:
-      'We reserve the right to modify or replace these terms at our sole discretion. It is your responsibility to check these terms periodically for changes. Your continued use of the website after the posting of any changes constitutes acceptance of those changes.'
+      'Project scopes, deliverables, timelines, and pricing are defined in written statements of work or engagement agreements.'
   },
   {
-    id: 'user-conduct',
-    heading: 'User conduct',
+    id: 'use-of-site',
+    heading: 'Use of Website',
     caption:
-      'You agree to use this website only for lawful purposes and in a manner consistent with all applicable local, national, and international laws and regulations.'
+      'You agree to use this website for lawful purposes only and not to interfere with its security or functionality.'
   },
   {
     id: 'intellectual-property',
-    heading: 'Intellectual property',
+    heading: 'Intellectual Property',
     caption:
-      'All content on this website, including but not limited to text, graphics, logos, images, audio clips, video clips, digital downloads, and data compilations, is the property of [Your Company Name] or its content suppliers and protected by international copyright laws.'
+      'All content on this website is the property of YOM Solutions or its licensors and is protected by applicable intellectual property laws.'
   },
   {
-    id: 'privacy-policy',
-    heading: 'Privacy policy',
+    id: 'confidentiality',
+    heading: 'Confidentiality',
     caption:
-      'We do not sell, trade, or otherwise transfer your personal information to third parties. We may share information with trusted service providers who assist us in operating our website, conducting our business, or servicing you.'
+      'Any non-public information shared during discussions or engagements should be treated as confidential unless otherwise agreed in writing.'
   },
   {
-    id: 'user-generated-content',
-    heading: 'User-generated content',
+    id: 'disclaimer',
+    heading: 'Disclaimer',
     caption:
-      'If you submit any material to this website, you grant [Your Company Name] a perpetual, royalty-free, worldwide license to use, reproduce, modify, adapt, publish, translate, create derivative works from, distribute, and display such material.'
+      'The website is provided “as is” without warranties of any kind. We do not guarantee uninterrupted or error-free operation.'
   },
   {
     id: 'limitation-of-liability',
-    heading: 'Limitation of liability',
+    heading: 'Limitation of Liability',
     caption:
-      'In no event shall [Your Company Name] or its affiliates be liable for any direct, indirect, incidental, special, or consequential damages resulting from the use or inability to use this website.'
-  },
-  {
-    id: 'indemnity',
-    heading: 'Indemnity',
-    caption:
-      "You agree to indemnify and hold harmless [Your Company Name] and its affiliates from any claims, actions, demands, damages, liabilities, costs, or expenses, including reasonable attorneys' fees, arising out of or related to your use of the website or any violation of these terms."
+      'To the maximum extent permitted by law, YOM Solutions is not liable for indirect, incidental, or consequential damages arising from use of this website.'
   },
   {
     id: 'governing-law',
-    heading: 'Governing law',
+    heading: 'Governing Law',
     caption:
-      'These terms are governed by and construed in accordance with the laws of [Your Country/State], without regard to its conflict of law principles.'
+      'These terms are governed by the laws of the State of Florida, without regard to conflict of law principles.'
+  },
+  {
+    id: 'contact',
+    heading: 'Contact',
+    caption:
+      'For questions about these terms, email info@yomsolutions.com or write to 2114 N Flamingo Road #649, Pembroke Pines, FL 33028.'
   }
 ];
 

@@ -1,103 +1,54 @@
-// @project
-import branding from '@/branding.json';
-
 export const faq = {
   heading: 'Frequently Asked Questions',
-  caption: `Answers to common queries about ${branding.brandName}.`,
-  defaultExpanded: 'Fees & Charges',
+  caption: 'Answers to common questions about how we work.',
+  defaultExpanded: 'panel0',
   faqList: [
     {
-      question: `Is ${branding.brandName} only for SaaS web apps?`,
-      answer: `While ${branding.brandName} is designed with SaaS applications in mind, it’s not limited to SaaS products. ${branding.brandName} is multipurpose and can be used for a variety of websites and applications, whether it’s for an agency, digital product, CRM, blog, AI platform, or any other system. ${branding.brandName} is versatile and adaptable to fit any use case, SaaS or not. It’s built for all types of projects!`,
-      category: 'General'
-    },
-    {
-      question: `What makes ${branding.brandName} different from other UI Kits?`,
-      answer: `${branding.brandName} offers industry-specific templates, a React Material UI Kit, Figma UI Kit, and flexible customization options that cater to both front-end marketing and admin interfaces.`,
-      category: 'General'
-    },
-    {
-      question: `Is ${branding.brandName} suitable for both developers and designers?`,
-      answer: {
-        content: `Yes, ${branding.brandName} is built for both, with a Figma UI kit for designers and React code for developers.`,
-        type: 'list',
-        data: [
-          { primary: 'Figma UI Kit for Designers.' },
-          { primary: 'React Material UI Code for Developers.' },
-          { primary: 'Seamless Collaboration.' }
-        ]
-      },
-      category: 'General'
-    },
-    {
-      question: `What is the difference between the Figma and codebase versions?`,
+      question: 'What kinds of AI projects do you take on?',
       answer:
-        'The Figma version is for design and prototyping, while the codebase version provides ready-to-use React components for development.',
+        'We focus on workflow automation, agentic systems, document intelligence, voice bots, and insight/reporting automation tied to real business outcomes.',
       category: 'General'
     },
     {
-      question: 'How can I download the template after purchase?',
-      answer: 'You will receive the template in a .zip format immediately after successfully purchasing the template.',
+      question: 'Do you only build custom solutions?',
+      answer: 'We build both custom systems and reusable platforms that can be configured across clients and workflows.',
       category: 'General'
     },
     {
-      question: `What's included in the ${branding.brandName} license?`,
-      answer: {
-        content: 'It includes the Figma UI kit, React Material UI codebase, regular updates, and customer support.',
-        type: 'list',
-        data: [
-          { primary: `One License = One End Product` },
-          { primary: `Separate License for Each Product` },
-          { primary: `Comply with License Terms` }
-        ]
-      },
-      category: 'Pricing & Licenses'
+      question: 'How do you start an engagement?',
+      answer: 'Most engagements begin with workflow discovery and a scoped pilot with clear success criteria.',
+      category: 'Engagement'
     },
     {
-      question: `Can I use ${branding.brandName} for multiple projects?`,
-      answer: {
-        content:
-          'No, one license allows usage in a single end product. For each new product or project, you are required to purchase a separate license. This ensures compliance with the licensing terms and provides ongoing support for each individual product. Make sure to obtain the appropriate license for every new project you work on.',
-        type: 'list',
-        data: [
-          { primary: `One License = One End Product` },
-          { primary: `Separate License for Each Product` },
-          { primary: `Comply with License Terms` }
-        ]
-      },
-      category: 'Pricing & Licenses'
+      question: 'How long does a pilot typically take?',
+      answer: 'For focused use cases, pilots are usually 3–6 weeks depending on complexity and data readiness.',
+      category: 'Engagement'
     },
-
     {
-      question: 'Do you offer refunds?',
+      question: 'Can you work with our existing systems?',
+      answer: 'Yes. We design tool and MCP integrations around the systems you already use.',
+      category: 'Engagement'
+    },
+    {
+      question: 'How do you handle data privacy and governance?',
       answer:
-        'Yes, we offer refunds, but only if you provide a valid reason to support your claim. For more details, please review our MUI Store Refund Policy.',
-      category: 'Pricing'
+        'We apply least-privilege access, define clear data boundaries, and design human-in-the-loop controls when needed.',
+      category: 'Security'
     },
     {
-      question: 'Do I get access to future updates?',
-      answer: {
-        content:
-          'Yes, you will receive future updates for 1 year from the date of purchase. If you need updates after 1 year, you will need to purchase the license again. However, this is not a renewal—your license is valid for a lifetime, but updates are limited to the 1-year period.',
-        type: 'list',
-        data: [{ primary: `1 Year Free Updates` }, { primary: `License validity is lifetime` }]
-      },
-      category: 'Support & Updates'
+      question: 'Do you offer ongoing support?',
+      answer: 'Yes. We offer ongoing optimization and platform evolution once the core system is deployed.',
+      category: 'Engagement'
     },
     {
-      question: 'Is support included with the template purchase?',
-      answer: {
-        content:
-          'Support is included for 6 months, but it is limited to resolving issues within the template itself. We do not provide support for installation, customization queries, or troubleshooting unrelated issues. For ongoing support beyond 6 months, you will need to extend the support period with an additional purchase.',
-        type: 'list',
-        data: [{ primary: `6 Months Support` }, { primary: `No Installation Support` }, { primary: `No Customization Support` }]
-      },
-      category: 'Support & Updates'
+      question: 'Can you help us position AI value to our clients?',
+      answer: 'Yes. We support reporting and messaging that makes AI outcomes clear and actionable for stakeholders.',
+      category: 'General'
     }
   ],
   getInTouch: {
-    link: { children: 'Get in Touch', href: branding.company.socialLink.support, target: '_blank', rel: 'noopener noreferrer' }
+    link: { children: 'Get in Touch', href: '/contact' }
   },
-  categories: ['General', 'Pricing & Licenses', 'Support & Updates'],
+  categories: ['General', 'Engagement', 'Security'],
   activeCategory: 'General'
 };

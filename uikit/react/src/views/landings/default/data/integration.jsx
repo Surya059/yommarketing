@@ -1,32 +1,21 @@
-// @project
-import SvgIcon from '@/components/SvgIcon';
-import { DOCS_URL } from '@/path';
-
 export const integration = {
-  headLine: 'Tailored for Every Industry',
-  captionLine: 'From Project Management to AI, see how our UI Kit helps you build SaaS applications tailored for a variety of industries.',
-  primaryBtn: {
-    children: 'Documentation',
-    startIcon: <SvgIcon name="tabler-help" color="background.default" />,
-    href: DOCS_URL,
-    target: '_blank',
-    rel: 'noopener noreferrer'
-  },
+  headLine: 'Built for Real-World Industries',
+  captionLine: 'We’ve applied AI to workflows across education, retail, finance, and operational services.',
+  primaryBtn: { children: 'See Capabilities', href: '/solutions' },
   tagList: [
-    { label: 'Project Management' },
-    { label: 'Customer Relationship Management (CRM)' },
-    { label: 'HR & Recruitment' },
-    { label: 'Finance & Accounting' },
-    { label: 'E-commerce Solutions' },
-    { label: 'Marketing Automation' },
-    { label: 'Healthcare & Telemedicine' },
-    { label: 'LMS' },
-    { label: 'AI & ML Platforms' },
-    { label: 'Inventory & Supply Chain Management' },
-    { label: 'Customer Support & Help Desk' },
-    { label: 'Email Marketing and SEO Tools' },
-    { label: 'Networking Platforms' },
-    { label: 'Blogging Tools' },
-    { label: 'Data Analytics & Business Intelligence' }
+    { label: 'Education & EdTech' },
+    { label: 'Retail & F&B' },
+    { label: 'Automotive & Dealerships' },
+    { label: 'Financial Services & Fintech' },
+    { label: 'CX Audits & Field Operations' },
+    { label: 'Market Research & Insights' },
+    { label: 'Real Estate & Property' },
+    { label: 'Logistics & Supply Chain' },
+    { label: 'Healthcare Operations' },
+    { label: 'Travel & Hospitality' },
+    { label: 'Public Sector & Services' },
+    { label: 'Professional Services' },
+    { label: 'Sales Enablement' },
+    { label: 'Enterprise Operations' }
   ]
 };

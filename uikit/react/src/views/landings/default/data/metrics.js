@@ -1,10 +1,10 @@
 export const metrics = {
-  heading: 'Endless Possibilities',
-  caption: 'Everything you need to design both the marketing site and the admin interface for your SaaS product.',
+  heading: 'Illustrative Outcomes',
+  caption: 'Designed for faster turnaround, cleaner data capture, and stronger client-facing insight.',
   blockDetail: [
-    { animationDelay: 0.1, counter: 200, defaultUnit: '+', caption: 'Blocks' },
-    { animationDelay: 0.2, counter: 50, defaultUnit: '+', caption: 'Admin Pages' },
-    { animationDelay: 0.3, counter: 7, defaultUnit: '+', caption: 'Landing Demos' },
-    { animationDelay: 0.4, counter: 1200, defaultUnit: '+', caption: 'Hours Saved' }
+    { animationDelay: 0.1, counter: 12, defaultUnit: '+', caption: 'AI initiatives delivered (placeholder)' },
+    { animationDelay: 0.2, counter: 5, defaultUnit: '+', caption: 'Reusable platform frameworks (placeholder)' },
+    { animationDelay: 0.3, counter: 4, defaultUnit: 'wk', caption: 'Typical pilot cycles (placeholder)' },
+    { animationDelay: 0.4, counter: 45, defaultUnit: '%', caption: 'Manual effort reduction (illustrative)' }
   ]
 };

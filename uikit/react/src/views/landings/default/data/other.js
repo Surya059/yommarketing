@@ -1,58 +1,52 @@
-// @project
-import { PAGE_PATH, SECTION_PATH } from '@/path';
-
 // @assets
 const imagePrefix = '/assets/images/presentation';
 
-// @project
-import branding from '@/branding.json';
-
 export const other = {
-  heading: `${branding.brandName} blocks `,
-  description: 'Explore a wide range of ready-made blocks—from Hero to CTA, Features, and more to speed up your design process.',
-  primaryBtn: { children: 'Explore all Blocks', href: SECTION_PATH },
+  heading: 'Flagship Capability Areas',
+  description: 'Core AI systems we’ve built and delivered across client workflows.',
+  primaryBtn: { children: 'Explore All Work', href: '/case-studies' },
   sections: [
     {
       animationDelay: 0.2,
-      title: 'Hero',
-      subTitle: '19 Different Variants',
-      image: `${imagePrefix}/hero-light.svg`,
-      link: PAGE_PATH.hero
+      title: 'Agentic Platforms',
+      subTitle: 'Multi-agent workflows + MCP tooling',
+      image: `${imagePrefix}/feature-light.svg`,
+      link: '/case-studies#agentic-platform'
     },
     {
       animationDelay: 0.3,
-      title: 'Call to Action',
-      subTitle: '14 Different Variants',
+      title: 'Voice Bot Systems',
+      subTitle: 'Onboarding and operations automation',
       image: `${imagePrefix}/cta-light.svg`,
-      link: PAGE_PATH.cta
+      link: '/case-studies#voice-bots'
     },
     {
       animationDelay: 0.4,
-      title: 'Features',
-      subTitle: '27 Different Variants',
-      image: `${imagePrefix}/feature-light.svg`,
-      link: PAGE_PATH.feature
+      title: 'Document Intelligence',
+      subTitle: 'Anchored extraction and structuring',
+      image: `${imagePrefix}/metrics-light.svg`,
+      link: '/case-studies#finance-insights'
     },
     {
       animationDelay: 0.2,
-      title: 'Metrics',
-      subTitle: '10 Different Variants',
-      image: `${imagePrefix}/metrics-light.svg`,
-      link: PAGE_PATH.metrics
+      title: 'Field Data Accuracy',
+      subTitle: 'Real-time validation & QC reduction',
+      image: `${imagePrefix}/integration-light.svg`,
+      link: '/case-studies#mystery-audit'
     },
     {
       animationDelay: 0.3,
-      title: 'Process',
-      subTitle: '8 Different Variants',
+      title: 'Insight Engines',
+      subTitle: 'Summaries, trends, and actionables',
       image: `${imagePrefix}/process-light.svg`,
-      link: PAGE_PATH.process
+      link: '/case-studies#insight-engines'
     },
     {
       animationDelay: 0.4,
-      title: 'Integration',
-      subTitle: '9 Different Variants',
-      image: `${imagePrefix}/integration-light.svg`,
-      link: PAGE_PATH.integration
+      title: 'Personalized Content Systems',
+      subTitle: 'Agentic lesson generation',
+      image: `${imagePrefix}/hero-light.svg`,
+      link: '/case-studies#agentic-teacher'
     }
   ]
 };

@@ -1,43 +1,38 @@
-// @project
-import { BUY_NOW_URL, FREEBIES_URL } from '@/path';
-
-const linkProps = { target: '_blank', rel: 'noopener noreferrer' };
-
 export const pricing = {
-  heading: 'The Affordable Unfair Advantage',
-  caption: 'Choose the plan that aligns with your SaaS product requirements.',
+  heading: 'Engagement Models',
+  caption: 'Choose the collaboration style that fits your goals and timeline.',
   features: [
-    { id: 1, label: '1 Demo Landing' },
-    { id: 2, label: '7 Demo Landing' },
-    { id: 3, label: '25 Components Blocks' },
-    { id: 4, label: '193+ Component Blocks' },
-    { id: 5, label: 'Dark/Light Mode' },
-    { id: 6, label: 'Typescript Version' },
-    { id: 7, label: 'Design File (Figma)' },
-    { id: 8, label: 'Multiple Color Options' },
-    { id: 9, label: 'RTL' },
-    { id: 10, label: 'Supbase Authentication' }
+    { id: 1, label: 'Workflow discovery and bottleneck mapping' },
+    { id: 2, label: 'Use case prioritization and success metrics' },
+    { id: 3, label: 'Pilot roadmap and architecture' },
+    { id: 4, label: 'Agent/tool/MCP design' },
+    { id: 5, label: 'Data extraction and structuring' },
+    { id: 6, label: 'Voice or conversational layers' },
+    { id: 7, label: 'QA and validation systems' },
+    { id: 8, label: 'Insight and reporting outputs' },
+    { id: 9, label: 'Deployment support' },
+    { id: 10, label: 'Iteration and scale planning' }
   ],
   plans: [
     {
-      title: 'Free',
+      title: 'Strategy Sprint',
       price: 0,
       active: false,
       featureTitle: 'Features',
-      content: 'Learn more about the MIT',
-      contentLink: { children: 'license', href: 'https://mui.com/store/license/', ...linkProps },
-      exploreLink: { children: 'Get Started With Free', href: FREEBIES_URL, ...linkProps },
-      featuresID: [1, 3]
+      content: 'Custom scope and quote available',
+      contentLink: { children: 'Contact us', href: '/contact' },
+      exploreLink: { children: 'Start a Sprint', href: '/contact' },
+      featuresID: [1, 2, 3, 4]
     },
     {
-      title: 'Pro',
-      active: false,
-      price: 69,
+      title: 'Build Partnership',
+      active: true,
+      price: 0,
       featureTitle: 'Features',
-      content: 'Learn more about the Pro',
-      contentLink: { children: 'license', href: 'https://mui.com/store/license/', ...linkProps },
-      exploreLink: { children: 'Get Started With Pro', href: BUY_NOW_URL, ...linkProps },
-      featuresID: [2, 4, 5, 6, 7, 8, 9, 10]
+      content: 'Full implementation and platform support',
+      contentLink: { children: 'Talk to us', href: '/contact' },
+      exploreLink: { children: 'Discuss a Build', href: '/contact' },
+      featuresID: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     }
   ]
 };

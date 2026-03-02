@@ -1,15 +1,13 @@
-// @project
-import branding from '@/branding.json';
 import { DynamicComponentType } from '@/enum';
 
 export const clientele = {
-  title: `${branding.brandName} to transform 12k+ online presence and achieve their business goals.`,
+  title: 'Trusted by teams building AI-enabled operations (placeholders)',
   clienteleList: [
-    { image: { component: 'clientele/Dribbble', type: DynamicComponentType.IMAGE } },
-    { image: { component: 'clientele/Reddit', type: DynamicComponentType.IMAGE } },
-    { image: { component: 'clientele/Mui', type: DynamicComponentType.IMAGE } },
-    { image: { component: 'clientele/Devto', type: DynamicComponentType.IMAGE } },
-    { image: { component: 'clientele/Envato', type: DynamicComponentType.IMAGE } }
+    { image: { component: 'clientele/Techlify', type: DynamicComponentType.IMAGE } },
+    { image: { component: 'clientele/Marketly', type: DynamicComponentType.IMAGE } },
+    { image: { component: 'clientele/Financely', type: DynamicComponentType.IMAGE } },
+    { image: { component: 'clientele/Realtor', type: DynamicComponentType.IMAGE } },
+    { image: { component: 'clientele/Devto', type: DynamicComponentType.IMAGE } }
   ]
 };
 

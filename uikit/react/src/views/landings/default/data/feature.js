@@ -72,94 +72,90 @@ export const feature5 = {
 };
 
 export const feature20 = {
-  heading: 'Comprehensive UI Kit Tailored to your Need',
-  caption: 'Ready to transform your SaaS designs with one powerful UI Kit?',
-  actionBtn: { children: 'Buy Now', href: BUY_NOW_URL, ...linkProps },
-  secondaryBtn: { children: 'Explore Blocks', href: SECTION_PATH },
+  heading: 'What We Build for Operational AI',
+  caption: 'Systems that move you from experimentation to repeatable business value.',
+  actionBtn: { children: 'Start a Pilot', href: '/contact' },
+  secondaryBtn: { children: 'View Case Studies', href: '/case-studies' },
   features: [
     {
-      icon: 'tabler-accessible',
-      title: 'WCAG Compliant',
-      content: 'Ensure accessibility with WCAG compliant design for browsing.'
-    },
-    {
-      icon: 'tabler-brand-google',
-      title: 'SEO Friendly',
-      content: 'Boost visibility with SEO-friendly features for better search rankings.'
+      icon: 'tabler-route',
+      title: 'Agentic Workflow Orchestration',
+      content: 'Multi-step pipelines with tool access, validation, and handoffs.'
     },
     {
       icon: 'tabler-stack-2',
-      title: 'MUI Components',
-      content: 'Customize Material 3 design MUI components for enhanced aesthetics.'
+      title: 'Platformized AI Capabilities',
+      content: 'Reusable systems configurable across clients and teams.'
     },
     {
-      icon: 'tabler-rocket',
-      title: 'High Performance UI',
-      content: 'Adjust content layout for visual coherence on various screen sizes.'
+      icon: 'tabler-microphone',
+      title: 'Voice & Chat Automation',
+      content: 'Domain-adaptive assistants for onboarding and operations.'
     },
     {
-      icon: 'tabler-help',
-      title: 'Detailed Documentation',
-      content: 'Access comprehensive documentation for easy guidance on platform usage.'
+      icon: 'tabler-file-analytics',
+      title: 'Document Intelligence',
+      content: 'Anchored extraction, structuring, and normalization of messy data.'
     },
     {
-      icon: 'tabler-refresh',
-      title: 'Regular Updates',
-      content: 'Receive consistent updates to keep the platform secure and up-to-date with the latest features.'
+      icon: 'tabler-chart-histogram',
+      title: 'Insight Generation',
+      content: 'Actionable summaries, trends, and decision-ready reporting.'
+    },
+    {
+      icon: 'tabler-shield-check',
+      title: 'Real-Time Quality Controls',
+      content: 'Data validation, contradiction detection, and compliance gates.'
     }
   ]
 };
 
 export const feature21 = {
-  heading: `Design Faster, Smarter with ${branding.brandName} Figma`,
-  caption: 'Unlock Figma’s advanced tools for streamlined, scalable, and responsive SaaS UI design.',
+  heading: 'How We Deliver AI That Works in Production',
+  caption: 'Practical execution, measurable outcomes, and systems that scale beyond the first use case.',
   image: '/assets/images/graphics/ai/desktop1-light.svg',
-  primaryBtn: { children: 'Free Figma', href: 'https://www.figma.com/community/file/1425095061180549847', ...linkProps },
-  secondaryBtn: {
-    children: 'Preview Pro Figma',
-    href: 'https://www.figma.com/design/mlkXfeqxUKqIo0GQhPBqPb/SaasAble---UI-Kit---Preview-only?node-id=11-1833&t=JBHOIIEuYZpmN6v8-1',
-    ...linkProps
-  },
+  primaryBtn: { children: 'See Our Process', href: '/about' },
+  secondaryBtn: { children: 'Book a Call', href: '/contact' },
   features: [
     {
       animationDelay: 0.1,
-      icon: 'tabler-components',
-      title: 'Component Architecture'
+      icon: 'tabler-map-search',
+      title: 'Workflow-first discovery'
     },
     {
       animationDelay: 0.2,
-      icon: 'tabler-moon',
-      title: 'Dark Mode'
+      icon: 'tabler-route',
+      title: 'Agentic orchestration design'
     },
     {
       animationDelay: 0.3,
-      icon: 'tabler-brightness-auto',
-      title: 'Auto Layout'
+      icon: 'tabler-plug-connected',
+      title: 'Domain tool and MCP integration'
     },
     {
       animationDelay: 0.4,
-      icon: 'tabler-accessible',
-      title: 'WCAG Compliant'
+      icon: 'tabler-shield-check',
+      title: 'Real-time validation layers'
     },
     {
       animationDelay: 0.1,
-      icon: 'tabler-icons',
-      title: 'Custom Icons'
+      icon: 'tabler-database',
+      title: 'Structured data pipelines'
     },
     {
       animationDelay: 0.2,
-      icon: 'tabler-file-stack',
-      title: 'Page Demos'
+      icon: 'tabler-report-analytics',
+      title: 'Insight generation and reporting'
     },
     {
       animationDelay: 0.3,
-      icon: 'tabler-brand-matrix',
-      title: 'Material 3 Guideline'
+      icon: 'tabler-rocket',
+      title: 'Pilot-to-production roadmap'
     },
     {
       animationDelay: 0.4,
-      icon: 'tabler-click',
-      title: 'Quick Customization'
+      icon: 'tabler-layers-subtract',
+      title: 'Reusable platform architecture'
     }
   ]
 };
@@ -262,68 +258,68 @@ export const feature23 = {
 };
 
 export const feature18 = {
-  heading: 'Powerful Admin Interface',
-  caption: 'Manage data, users, and workflows effortlessly with intuitive, customizable admin controls and features.',
+  heading: 'Applied AI Use Cases We’ve Delivered',
+  caption: 'Proof that our work goes beyond demos into real operational systems.',
   topics: [
     {
       icon: 'tabler-sparkles',
-      title: 'Material UI Powered',
-      title2: 'Leverage Power of Material UI Components',
-      description: 'The power and flexibility of Material UI components in admin template',
-      image: '/assets/images/graphics/default/admin-dashboard.png',
+      title: 'Agentic Development Platform',
+      title2: 'Multi-Agent Workflow Orchestration',
+      description: 'A configurable platform to define workflows, tools, and MCPs for client-specific automation.',
+      image: '/assets/images/graphics/ai/graphics19-light.svg',
       list: [
-        { primary: 'Next.js JavaScript/TypeScript' },
-        { primary: 'Customizable Themes' },
-        { primary: 'Rich Form and Table Components' },
-        { primary: 'Responsive Grid System' }
+        { primary: 'Workflow definition' },
+        { primary: 'Tool/MCP integration' },
+        { primary: 'Agent handoffs' },
+        { primary: 'Reusable deployment model' }
       ],
-      actionBtn: { children: 'View Dashboard', href: ADMIN_PATH, ...linkProps },
-      actionBtn2: { children: 'Docs', href: DOCS_URL, ...linkProps }
+      actionBtn: { children: 'View Case Study', href: '/case-studies#agentic-platform' },
+      actionBtn2: { children: 'Talk to Us', href: '/contact' }
     },
     {
       icon: 'tabler-palette',
-      title: 'Customizable Themes',
-      title2: 'Flexible Theming Options',
-      description: 'Tailor themes effortlessly with MUI 7 robust theming system.',
-      image: '/assets/images/graphics/default/admin-dashboard-2.png',
+      title: 'Voice Bot Platform',
+      title2: 'Domain-Adaptive Voice Automation',
+      description: 'A reusable voice bot system for onboarding, intake, and process guidance across industries.',
+      image: '/assets/images/graphics/ai/graphics12-light.svg',
       list: [
-        { primary: 'Easy options for Theming' },
-        { primary: 'Layout Options' },
-        { primary: 'Color Presets tailored to your Web Apps' },
-        { primary: 'Consistency in Design' }
+        { primary: 'Onboarding flows' },
+        { primary: 'Structured intake' },
+        { primary: 'SOP guidance' },
+        { primary: 'Multi-domain configuration' }
       ],
-      actionBtn: { children: 'View Dashboard', href: ADMIN_PATH, ...linkProps },
-      actionBtn2: { children: 'Docs', href: DOCS_URL, ...linkProps }
+      actionBtn: { children: 'View Case Study', href: '/case-studies#voice-bots' },
+      actionBtn2: { children: 'Talk to Us', href: '/contact' }
     },
     {
-      icon: 'tabler-rocket',
-      title: 'Faster Development',
-      title2: 'Rapid Development',
-      description: 'Launch projects quicker with pre-built layouts and components.',
-      image: '/assets/images/graphics/default/admin-dashboard-3.png',
+      icon: 'tabler-file-analytics',
+      title: 'Finance Insight Extractor',
+      title2: 'Statement-to-Insight Intelligence',
+      description: 'Anchored extraction + LLM structuring for recurring spend, inflow/outflow, and cycles.',
+      image: '/assets/images/graphics/ai/graphics15-light.svg',
       list: [
-        { primary: 'Time Saving' },
-        { primary: 'Tested and Reliable' },
-        { primary: 'Customization Ready' },
-        { primary: 'Enhanced User Experience' }
+        { primary: 'Anchor extraction' },
+        { primary: 'Structured transactions' },
+        { primary: 'Recurring detection' },
+        { primary: 'Visual dashboards' }
       ],
-      actionBtn: { children: 'View Dashboard', href: ADMIN_PATH, ...linkProps },
-      actionBtn2: { children: 'Docs', href: DOCS_URL, ...linkProps }
+      actionBtn: { children: 'View Case Study', href: '/case-studies#finance-insights' },
+      actionBtn2: { children: 'Talk to Us', href: '/contact' }
     },
     {
-      icon: 'tabler-scale',
-      title: 'Scalability',
-      title2: 'Build to Scale',
-      description: 'Easily scale your app with flexible, modular, and extensible templates.',
-      image: '/assets/images/graphics/default/admin-dashboard.png',
+      icon: 'tabler-map-pin',
+      title: 'Mystery Audit Transformation',
+      title2: 'Real-Time Data Accuracy & QC Reduction',
+      description: 'AI-driven validation for field data, images, and adaptive survey flows.',
+      image: '/assets/images/graphics/ai/graphics20-light.svg',
       list: [
-        { primary: 'Modular Architecture' },
-        { primary: 'Performance Optimized' },
-        { primary: 'Extensible Codebase' },
-        { primary: 'Future Proof Design' }
+        { primary: 'Image validation' },
+        { primary: 'Geo-gating' },
+        { primary: 'Dynamic surveys' },
+        { primary: 'Contradiction detection' }
       ],
-      actionBtn: { children: 'View Dashboard', href: ADMIN_PATH, ...linkProps },
-      actionBtn2: { children: 'Docs', href: DOCS_URL, ...linkProps }
+      actionBtn: { children: 'View Case Study', href: '/case-studies#mystery-audit' },
+      actionBtn2: { children: 'Talk to Us', href: '/contact' }
     }
   ]
 };
